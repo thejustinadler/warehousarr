@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Warehousarr">
+<path d="m32 5 25 14v26L32 59 7 45V19L32 5Z" fill="#161e29" stroke="#efa94e" stroke-width="3"/>
+<path d="m15 24 17-10 17 10v20H15V24Z" stroke="#efa94e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M22 33h20v12H22V33Zm0 6h20" stroke="#efa94e" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="m29 23 7 4-7 4v-8Z" fill="#efa94e"/>
+</svg>

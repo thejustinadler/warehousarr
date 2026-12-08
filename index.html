@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Warehousarr · Library</title>
+<link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css">
+<body>
+<aside class="rail"><div class="brand"><img src="logo.svg" alt=""><strong>Warehous<span>arr</span></strong></div>
+<nav aria-label="Library filters"><span class="navlabel">LIBRARY</span><button data-filter="all" class="active" aria-pressed="true">▤ <span>All media</span></button><button data-filter="candidate" aria-pressed="false">◇ <span>Backup candidates</span></button><button data-filter="verified" aria-pressed="false">✓ <span>Replacement found</span></button><button data-filter="unknown" aria-pressed="false">◌ <span>Needs a check</span></button></nav>
+<div class="shelf"><span class="dot"></span> Report only<br><small>No media writes enabled</small></div></aside>
+<main>
+<header><span>WAREHOUSARR <b>/</b> LIBRARY</span><strong id="environment">LOCAL MEDIA REPORT</strong></header>
+<div class="workspace">
+<div class="intro"><div><h1>Library availability</h1><p>Find the files you’d have trouble replacing.</p></div><span class="tag">REPORT ONLY</span></div>
+<section class="summary" aria-label="Report totals">
+<div><span>BACKUP CANDIDATES</span><strong id="bytes">—</strong><small id="candidates">No catalogue yet</small></div>
+<div><span>REPLACEMENT FOUND</span><strong id="available">—</strong><small>Same movie or exact episode</small></div>
+<div><span>NEEDS A CHECK</span><strong id="unknown">—</strong><small>Incomplete results or not yet checked</small></div>
+</section>
+<section class="route" aria-label="Data flow">
+<div><small>CATALOGUE</small><b>Plex media server</b></div><span aria-hidden="true">→</span><div><small>CHECK AVAILABILITY</small><b>Sonarr + Radarr</b></div><span aria-hidden="true">→</span><div><small>OUTPUT</small><b>Availability report</b></div>
+</section>
+<section class="library"><div class="tablebar"><div><h2 id="viewtitle">All media</h2><small id="freshness">Waiting for first catalogue</small></div><label>Search <input type="search" id="query" placeholder="Title, episode or library"></label></div>
+<div class="tablewrap"><table><thead><tr><th scope="col">Title</th><th scope="col">Library</th><th scope="col">Availability</th><th scope="col">Evidence</th><th scope="col">File size</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="tablefoot"><small id="rowscount" aria-live="polite"></small><button id="previous" aria-label="Previous page">‹</button><button id="next" aria-label="Next page">›</button></div></section>
+<p class="policy">Resolution and edition don’t have to match. A tracker error or uncertain match is not evidence that a file is replaceable.</p>
+</div></main><script defer src="app.js"></script></body></html>

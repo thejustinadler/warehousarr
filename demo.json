@@ -1,0 +1,103 @@
+{
+  "sample": true,
+  "mode": "report-only",
+  "cataloguedAt": "2026-01-15T12:00:00Z",
+  "files": [
+    {
+      "title": "A Map of Tomorrow",
+      "episode": "2024",
+      "library": "Movies",
+      "status": "candidate",
+      "reason": "Two verified searches found no seeded match",
+      "bytes": 12670153523
+    },
+    {
+      "title": "Quiet Harbour",
+      "episode": "S01E04 \u00b7 The Breakwater",
+      "library": "Series",
+      "status": "candidate",
+      "reason": "Two verified searches found no seeded match",
+      "bytes": 4724464025
+    },
+    {
+      "title": "North of the Pines",
+      "episode": "2021",
+      "library": "Movies",
+      "status": "candidate",
+      "reason": "Two verified searches found no seeded match",
+      "bytes": 9234179686
+    },
+    {
+      "title": "The Glass Observatory",
+      "episode": "2025",
+      "library": "Movies",
+      "status": "unknown",
+      "reason": "Result coverage could not be confirmed",
+      "bytes": 15247133900
+    },
+    {
+      "title": "Weather Station Nine",
+      "episode": "S02E03 \u00b7 First Light",
+      "library": "Series",
+      "status": "unknown",
+      "reason": "Partial tracker coverage \u00b7 no replacement verified",
+      "bytes": 3328599654
+    },
+    {
+      "title": "Postcards from Orbit",
+      "episode": "2023",
+      "library": "Movies",
+      "status": "unknown",
+      "reason": "Waiting for a search slot",
+      "bytes": 10093173145
+    },
+    {
+      "title": "Midnight in Alder Bay",
+      "episode": "2022",
+      "library": "Movies",
+      "status": "verified",
+      "reason": "Exact movie match with seeders",
+      "bytes": 10952166604
+    },
+    {
+      "title": "The Lantern District",
+      "episode": "S01E02 \u00b7 Paper Signals",
+      "library": "Series",
+      "status": "verified",
+      "reason": "Exact episode match with seeders",
+      "bytes": 3543348019
+    },
+    {
+      "title": "Between Two Rivers",
+      "episode": "2024",
+      "library": "Movies",
+      "status": "verified",
+      "reason": "Exact movie match with seeders",
+      "bytes": 14602888806
+    },
+    {
+      "title": "Morning at Signal Hill",
+      "episode": "2020",
+      "library": "Movies",
+      "status": "verified",
+      "reason": "Exact movie match with seeders",
+      "bytes": 8482560409
+    },
+    {
+      "title": "Radio Workshop",
+      "episode": "S01E06 \u00b7 The Field Recorder",
+      "library": "Series",
+      "status": "verified",
+      "reason": "Exact episode match with seeders",
+      "bytes": 3006477107
+    },
+    {
+      "title": "The Other Side of Winter",
+      "episode": "2025",
+      "library": "Movies",
+      "status": "verified",
+      "reason": "Exact movie match with seeders",
+      "bytes": 13529146982
+    }
+  ]
+}
